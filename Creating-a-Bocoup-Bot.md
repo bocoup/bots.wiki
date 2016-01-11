@@ -31,7 +31,7 @@ const key = require('../lib/token').get(config, 'samplebot');
 const samplebot = new Slack(key, true, true);
 
 samplebot.on('message', function(message) {
-  // do stuff
+  console.log('Connected to %s as @%s', this.team.name, this.self.name);
 });
 ```
 
