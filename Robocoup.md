@@ -1,6 +1,8 @@
-Robocoup is your window into the Bocoup database. You can get all sorts of information about your fellow Bocoupers from this bot. To get started, send it the message "help" (e.g. /dm robocoup help).
+Robocoup is your window into the Bocoup database. You can get all sorts of information about your fellow Bocoupers from this bot. To get started, send it the message "help" (e.g. `/dm robocoup help`).
 
 ### Adding Commands
+
+Don't see the thing you're looking for? 
 
 To add a new command for robocoup, create a file in `src/robocoup/commands`.
 The name of the file will be the name of the command and will appear as an
