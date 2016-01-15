@@ -42,4 +42,4 @@ samplebot.on('message', function(message) {
 });
 ```
 
-Be sure to follow the steps listed in [Working on an existing bot](#working-on-an-existing-bot) to create a `samplebot` and `samplebot-staging` bot. Add the API keys to `bots.json` and `scp` it over to `/mnt/secrets` on `nest.bocoup.com`, using the robocoup entry as an example.
+Before merging your new bot into `master`, be sure to follow the steps listed in [Working on an existing bot](#working-on-an-existing-bot) to create a production `samplebot` bot. Be sure to add the bot's API key to `bots.json` and `scp` it over to `/mnt/secrets` on `nest.bocoup.com`, using the robocoup entry as an example.
