@@ -15,7 +15,7 @@ If you're creating a brand new bot, you'll need to follow the instructions in [C
 1. Press the big **Add Bot Integration** button.
 1. Note the bot's API Token, and create a `TOKEN_????????` file in the project root containing that API Token.
    * For example, for robocoup, I might do: `echo YOUR_API_TOKEN > TOKEN_ROBOCOUP` 
-1. Click the big **Save Integration** button.
+1. If you made any changes on this page, click the big **Save Integration** button.
 
 
 ## Creating a brand new bot
