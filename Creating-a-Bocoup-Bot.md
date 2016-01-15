@@ -31,7 +31,7 @@ const key = getToken(config, 'samplebot');
 const samplebot = new Slack(key, true, true);
 
 samplebot.on('open', function() {
-  console.log('Connected to %s as @%s', this.team.name, this.self.name);
+  console.log(`Connected to ${this.team.name} as @${this.self.name}`);
 });
 
 samplebot.on('message', function(message) {
