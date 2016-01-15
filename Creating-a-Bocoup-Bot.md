@@ -23,15 +23,22 @@ If you're creating a brand new bot, you'll need to follow the instructions in [C
 This example `src/samplebot/index.js` file looks for a `TOKEN_SAMPLEBOT` API Token file in the project root, and if not found, falls back to the `config.creds.slack.samplebot` property in `bots.json`:
 
 ```js
-const Slack = require('slack-client');
-
-const config = require('../../config')
-const key = require('../lib/token').get(config, 'samplebot');
+import Slack from 'slack-client';
+import config from '../../config';
+import {get as getToken} from '../lib/token';
+const key = getToken(config, 'samplebot');
 
 const samplebot = new Slack(key, true, true);
 
-samplebot.on('message', function(message) {
+samplebot.on('open', function() {
   console.log('Connected to %s as @%s', this.team.name, this.self.name);
+});
+
+samplebot.on('message', function(message) {
+  const channel = this.getChannelGroupOrDMByID(message.channel);
+  if (!channel.is_im && message.type === 'message' && !message.subtype) {
+    channel.send(`You just said: ${message.text}`);
+  }
 });
 ```
 
