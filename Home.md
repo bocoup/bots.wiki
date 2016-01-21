@@ -8,3 +8,4 @@
   2. [[Deployment]]
   3. [[Creating a Bocoup Bot]]
   4. [[Robocoup]]
+  5. [[Badgebot]]
