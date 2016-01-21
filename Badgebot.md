@@ -17,7 +17,7 @@ _someone who is new to the bot or needs help:_
 
 * Sue has never used the bot before but she wants to know what it's all about
 * Sue types "/badgebot_help" in Slack
-* Sue sees a list of badgebot commands in her Slack channel provided by badgebot. It says " When you type "/badge_[USERNAME]in a [SLACK channel] it will issue the user a badge." 
+* Sue sees a list of badgebot commands in her Slack channel provided by badgebot. It says " When you type "/badge [USERNAME]in a [SLACK channel] it will issue the user a badge." 
 
 ------
 
