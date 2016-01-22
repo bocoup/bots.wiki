@@ -8,4 +8,5 @@
   2. [[Deployment]]
   3. [[Creating a Bocoup Bot]]
   4. [[Robocoup]]
-  5. [Badgebot](https://github.com/bocoup/bots/wiki/Badge-Bot)
+  5. [[Thanksbot]]
+  6. [[Badgebot]]
