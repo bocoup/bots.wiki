@@ -5,7 +5,10 @@ A bot that allows you to give badges to your peers for work on projects.
 
 ## What is a badge?
 
-Jess to add
+Jess to add:
+- what's a badge 
+- how can staff see what a badge is?
+- what's the value of badges?
 
 ## User Flow
 
