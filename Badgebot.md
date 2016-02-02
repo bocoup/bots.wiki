@@ -7,6 +7,10 @@ A bot that allows you to give badges to your peers for work on projects.
 
 According to the [Badge Alliance](http://www.badgealliance.org/) "a badge is a symbol or indicator of an accomplishment, skill, quality or interest. From the Boy and Girl Scouts, to PADI diving instruction, to the more recently popular geo-location game, Foursquare, badges have been successfully used to set goals, motivate behaviors, represent achievements and communicate success in many contexts. A “digital badge” is an online record of achievements, tracking the recipient’s communities of interaction that issued the badge and the work completed to get it. Digital badges can support connected learning environments by motivating learning and signaling achievement both within particular communities as well as across communities and institutions."
 
+At Bocoup, we will have a badge database. In the database there will be a list of badges with descriptions. This can be edited so long as we follow the data model. 
+
+The badges that we will be issuing are peer to peer badges. This means that badges will be issued by peers and colleagues, rather than a designated "badge issuer" who has some form of higher level credentials.
+
 ## Digital vs. Open Badges
 There are two types of badges - digital and open. I would like for the bot to issue _open badges_.
 Digital badges are basically some kind of online representation of your skill. An Open Badge, however "take[s] that concept one step further, and allows you to verify your skills, interests and achievements through credible organizations and attaches that information to the badge image file, hard-coding the metadata for future access and review. Because the system is based on an open standard, earners can combine multiple badges from different issuers to tell the complete story of their achievements — both online and off. Badges can be displayed wherever earners want them on the web, and share them for employment, education or lifelong learning."(Source: [Badge Alliance](http://www.badgealliance.org/why-badges/)) 
@@ -15,8 +19,9 @@ Digital badges are basically some kind of online representation of your skill. A
 
 Open Badges have a technical specification for "packaging information about accomplishments, embedding it into portable image files as digital badges, and establishing an infrastructure for its validation. This specification includes term definitions for representations of data in Open Badges. These term definitions appear in the current JSON-LD context (v1.1) for the Open Badges Standard."(Source: [openbadgespec.org](http://openbadgespec.org/))
 
-- how can staff see what a badge is?
-- what's the value of badges?
+## How can staff see what a badge is?
+
+## What's the value of badges?
 
 ## User Flow
 
