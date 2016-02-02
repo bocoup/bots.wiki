@@ -3,6 +3,10 @@
 A bot that allows you to give badges to your peers for work on projects.
 
 
+## What is a badge?
+
+Jess to add
+
 ## User Flow
 
 * While working on the Harvard project with Bmac, Jess notices what a great mentor Bmac is to the junior developers at Harvard.
