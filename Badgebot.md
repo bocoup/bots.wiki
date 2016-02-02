@@ -47,6 +47,7 @@ For the first release/ experiment we should build around the communal affordance
 * Jess goes to #hbp slack channel (where Bmac and Jess hang out for Harvard)
 * Jess texts "/badge bmac for mentorship" in Slack
 * Bmac gets an email saying "Jess gave you a badge for mentorship on #hbp" 
+* Bmac's badges are listed on his page at people.bocoup.com
 
 ------
 
