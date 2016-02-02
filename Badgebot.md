@@ -13,7 +13,7 @@ Digital badges are basically some kind of online representation of your skill. A
 
 ## Technical Specification
 
-Open Badges have a technical specification for "packaging information about accomplishments, embedding it into portable image files as digital badges, and establishing an infrastructure for its validation. This specification includes term definitions for representations of data in Open Badges. These term definitions appear in the current JSON-LD context (v1.1) for the Open Badges Standard."(Source: [openbadgesspec.org](http://openbadgespec.org/))
+Open Badges have a technical specification for "packaging information about accomplishments, embedding it into portable image files as digital badges, and establishing an infrastructure for its validation. This specification includes term definitions for representations of data in Open Badges. These term definitions appear in the current JSON-LD context (v1.1) for the Open Badges Standard."(Source: [openbadgespec.org](http://openbadgespec.org/))
 
 - how can staff see what a badge is?
 - what's the value of badges?
