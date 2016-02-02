@@ -21,6 +21,12 @@ Open Badges have a technical specification for "packaging information about acco
 
 ## How can staff see what a badge is?
 
+Staff can see what a badge is in two ways:
+
+1. **They can dm badgebot** by writing "badge list" to see simple wiki style definition of all the badges. They can then type " describe [badgename]" to see a detailed description of a specific badge.
+
+2. They can take a **look at the database**.
+
 ## What's the value of badges?
 
 ## User Flow
