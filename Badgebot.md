@@ -27,6 +27,27 @@ Staff can see what a badge is in two ways:
 
 2. They can take a **look at the database**.
 
+
+## What's included in the issuer metadata?
+
+Metadata about the issuer is defined in JSON at a URL/IRI defined by the BadgeClass’s issuer property.
+
+Our data should look like:
+`
+{
+  "@context": "https://w3id.org/openbadges/v1",
+  "type": "Issuer",
+  "id": "https://bocoup.com/organization.json",
+  "name": "Bocoup",
+  "image": "https://static.bocoup.com/assets/img/bocoup.png",
+  "url": "https://bocoup.com/",
+  "email": "badges@bocoup.com",
+  "revocationList": "https://bocoup.com/revoked.json"
+}
+`
+
+
+
 ## Where can staff see their own badges?
 Staff can see a list of their badges on their "people" pages at Bocoup.
 
