@@ -4,9 +4,7 @@
   1. [Waffle Board](https://waffle.io/bocoup/bots)
 
 2. **Bots**
-  1. [[Local Development]]
-  2. [[Deployment]]
-  3. [[Creating a Bocoup Bot]]
-  4. [[Robocoup]]
-  5. [[Thanksbot]]
-  6. [[Badgebot]]
+  1. [[Creating a Bocoup Bot]]
+  2. [[Robocoup]]
+  3. [[Thanksbot]]
+  4. [[Badgebot]]
