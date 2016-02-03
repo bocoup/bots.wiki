@@ -12,7 +12,7 @@ At Bocoup, we will have a badge database. In the database there will be a list o
 The badges that we will be issuing are peer to peer badges. This means that badges will be issued by peers and colleagues, rather than a designated "badge issuer" who has some form of higher level credentials.
 
 ## Digital vs. Open Badges
-There are two types of badges - digital and open. I would like for the bot to issue _open badges_.
+There are two types of badges - digital and open. This bot will issue _open badges_.
 Digital badges are basically some kind of online representation of your skill. An Open Badge, however "take[s] that concept one step further, and allows you to verify your skills, interests and achievements through credible organizations and attaches that information to the badge image file, hard-coding the metadata for future access and review. Because the system is based on an open standard, earners can combine multiple badges from different issuers to tell the complete story of their achievements — both online and off. Badges can be displayed wherever earners want them on the web, and share them for employment, education or lifelong learning."(Source: [Badge Alliance](http://www.badgealliance.org/why-badges/)) 
 
 ## Technical Specification
