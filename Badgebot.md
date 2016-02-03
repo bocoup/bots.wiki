@@ -41,6 +41,14 @@ For the first release/ experiment we should build around the communal affordance
 * **Good listener** - Your listening skills are invaluable to our projects at Bocoup.
 
 
+## What if more than one person gives you the same badge?
+
+That's pretty awesome.
+
+You will only receive the badge one time, but you will:
+- still get a notification
+- see that documented in the people page as "Isaac got the mentor badge and was endorsed three times."
+- be able to see who gave you the badges 
 
 ## What's the value of badges?
 
