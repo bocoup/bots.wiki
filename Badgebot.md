@@ -27,6 +27,10 @@ Staff can see what a badge is in two ways:
 
 2. They can take a **look at the database**.
 
+## Where can staff see their own badges?
+Staff can see a list of their badges on their "people" pages at Bocoup.
+
+
 ## Beta Badges for Bocoup
 For the first release/ experiment we should build around the communal affordances of peer recognition in the workplace. Badges that might be issued here could include:
 
@@ -35,7 +39,6 @@ For the first release/ experiment we should build around the communal affordance
 * **Leadership** - Your leadership skills have pulled us all together at Bocoup.
 * **Team player**  - You complete me - well, you complete the team and make things run better at Bocoup.
 * **Good listener** - Your listening skills are invaluable to our projects at Bocoup.
-
 
 
 
