@@ -41,6 +41,28 @@ For the first release/ experiment we should build around the communal affordance
 
 ## What's the value of badges?
 
+Bocoup currently does a light touch skills assessment of staff. This is done by sending a questionnaire to staff  a few times a year that asks staff to rate their technical skills. There are several issues with this, including:
+* soft skills aren't always accounted for
+* humble staff (or cocky staff for that matter) won't rate themselves as the world sees them
+* this doesn't take into account interest levels
+* this doesn't take into account skills in relationship to projects at Bocoup
+
+Additionally, the skills are currently represented in a way that optimizes for the experience of account managers viewing this data to evaluate who should work on what project, which is great but their are so many more interesting possibilities around learning and skill development that could be considered.
+
+Open Badges, done in a peer to peer environment will allow staff to:
+* acknowledge their peers
+* evaluate and manage their skills data on an ongoing basis
+* associate projects with skills and learning
+
+
+## When is a good time to issue badges?
+
+There are so many opportunities to build this into our current workflow. Here are a few examples:
+* At a postmortem
+* At a critique
+* At a 1 on 1
+* When someone just did something impressive on a project and you want to capture it
+
 ## User Flow
 
 * While working on the Harvard project with Bmac, Jess notices what a great mentor Bmac is to the junior developers at Harvard.
