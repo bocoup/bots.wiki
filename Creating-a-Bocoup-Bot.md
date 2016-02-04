@@ -25,7 +25,7 @@ Create a folder in `src` for your bot, in this case, `src/samplebot/index.js`
 import config from '../../config';
 import {createBot} from '../lib/bot';
 
-const samplebot = createBot('badgebot', config.samplebot);
+const samplebot = createBot('samplebot', config.badgebot);
 
 samplebot.on('open', function() {
   console.log(`Connected to ${this.team.name} as @${this.self.name}`);
@@ -33,10 +33,13 @@ samplebot.on('open', function() {
 
 samplebot.on('message', function(message) {
   const channel = this.getChannelGroupOrDMByID(message.channel);
-  if (!channel.is_im && message.type === 'message' && !message.subtype) {
+  if (channel.is_im && message.type === 'message' && !message.subtype) {
     channel.send(`You just said: ${message.text}`);
   }
 });
+
+
+export default samplebot;
 ```
 
 Before merging your new bot into `master`, be sure to follow the steps listed in [Working on an existing bot](#working-on-an-existing-bot) to create a production `samplebot` bot. Be sure to add the bot's API key to `bots.json` and `scp` it over to `/mnt/secrets` on `nest.bocoup.com`, using the robocoup entry as an example.
