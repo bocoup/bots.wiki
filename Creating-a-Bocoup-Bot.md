@@ -10,25 +10,22 @@ If you're creating a brand new bot, you'll need to follow the instructions in [C
 ## Working with an existing bot
 
 1. Visit this URL: <https://bocoup.slack.com/services/new/bot>
-1. Enter the desired bot name.
+2. Enter the desired bot name.
    * For example, if I was working on robocoup, I'd name the bot `robocoup-cowboy`
-1. Press the big **Add Bot Integration** button.
-1. Note the bot's API Token, and create a `TOKEN_????????` file in the project root containing that API Token.
+3. Press the big **Add Bot Integration** button.
+4. Note the bot's API Token, and create a `TOKEN_????????` file in the project root containing that API Token.
    * For example, for robocoup, I might do: `echo YOUR_API_TOKEN > TOKEN_ROBOCOUP` 
-1. If you made any changes on this page, click the big **Save Integration** button.
-
+5. If you made any changes on this page, click the big **Save Integration** button.
 
 ## Creating a brand new bot
 
-This example `src/samplebot/index.js` file looks for a `TOKEN_SAMPLEBOT` API Token file in the project root, and if not found, falls back to the `config.creds.slack.samplebot` property in `bots.json`:
+Create a folder in `src` for your bot, in this case, `src/samplebot/index.js`
 
 ```js
-import Slack from 'slack-client';
 import config from '../../config';
-import {get as getToken} from '../lib/token';
-const key = getToken(config, 'samplebot');
+import {createBot} from '../lib/bot';
 
-const samplebot = new Slack(key, true, true);
+const samplebot = createBot('badgebot', config.samplebot);
 
 samplebot.on('open', function() {
   console.log(`Connected to ${this.team.name} as @${this.self.name}`);
