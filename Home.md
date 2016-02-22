@@ -9,3 +9,4 @@
   3. [[Robocoup]]
   4. [[Thanksbot]]
   5. [[Badgebot]]
+  6. [[Donebot]]
