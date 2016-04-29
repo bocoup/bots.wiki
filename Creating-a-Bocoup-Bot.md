@@ -7,14 +7,14 @@ If you're editing the JavaScript code for an existing bot in order to add functi
 
 If you're creating a brand new bot, you'll need to follow the instructions in [Creating a brand new bot](#creating-a-brand-new-bot).
 
-## Working with an existing bot
+## Working on an existing bot
 
+1. Ensure you have executed `npm run get-secrets` to create a `.env` file in the root of the project. This is where the authorization token for your bot will be stored.
 1. Visit this URL: <https://bocoup.slack.com/services/new/bot>
 2. Enter the desired bot name.
-   * For example, if I was working on robocoup, I'd name the bot `robocoup-cowboy`
+   * For example, if I was working on robocoup, I'd create the bot `robocoup-cowboy`
 3. Press the big **Add Bot Integration** button.
-4. Note the bot's API Token, and create a `TOKEN_????????` file in the project root containing that API Token.
-   * For example, for robocoup, I might do: `echo YOUR_API_TOKEN > TOKEN_ROBOCOUP` 
+4. Note the bot's API Token and add it to `.env` by running `echo TOKEN_ROBOCOUP=YOUR_API_TOKEN >> .env` 
 5. If you made any changes on this page, click the big **Save Integration** button.
 
 ## Creating a brand new bot
@@ -42,4 +42,4 @@ samplebot.on('message', function(message) {
 export default samplebot;
 ```
 
-Before merging your new bot into `master`, be sure to follow the steps listed in [Working on an existing bot](#working-on-an-existing-bot) to create a production `samplebot` bot. Be sure to add the bot's API key to `bots.json` and `scp` it over to `/mnt/secrets` on `nest.bocoup.com`, using the robocoup entry as an example.
+Before merging your new bot into `master`, be sure to follow the steps listed in [Working on an existing bot](#working-on-an-existing-bot) to create a production `samplebot` bot. To ensure it will work in production, ssh to `nest.bocoup.com` and add the production bot token to `/mnt/secrets/bot-keys`.
