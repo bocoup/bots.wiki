@@ -14,7 +14,14 @@ If you're creating a brand new bot, you'll need to follow the instructions in [C
 2. Enter the desired bot name.
    * For example, if I was working on robocoup, I'd create the bot `robocoup-cowboy`
 3. Press the big **Add Bot Integration** button.
-4. Note the bot's API Token and add it to `.env` by running `echo TOKEN_ROBOCOUP=YOUR_API_TOKEN >> .env` 
+4. Note the bot's API Token and add it to `.env` by running `echo TOKEN_ROBOCOUP=YOUR_API_TOKEN >> .env` When you are done it should look something like this:
+```
+AWS_ACCESS_KEY_ID=<SECRET KEY HERE>
+AWS_SECRET_ACCESS_KEY=<SECRET KEY HERE>
+AWS_DEFAULT_REGION=us-east-1
+TOKEN_ROBOCOUP=<SECRET KEY HERE>
+```
+
 5. If you made any changes on this page, click the big **Save Integration** button.
 
 ## Creating a brand new bot
