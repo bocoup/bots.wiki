@@ -21,7 +21,6 @@ AWS_SECRET_ACCESS_KEY=<SECRET KEY HERE>
 AWS_DEFAULT_REGION=us-east-1
 TOKEN_ROBOCOUP=<SECRET KEY HERE>
 ```
-
 5. If you made any changes on this page, click the big **Save Integration** button.
 
 ## Creating a brand new bot
