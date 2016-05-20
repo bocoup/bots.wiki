@@ -12,7 +12,9 @@ Jess, Pam, Isaac and Bmac are working on a project together. They want to get de
 * Jess types "/iwill wireframe the navigation flow" and clicks Enter
 * 🍅bot messages the channel "Jess will wireframe the navigation flow. We are just waiting for someone to start the pom. If that's you, type "/start" to begin" 
 * Isaac types "/iwill mockup the visual language studies"and clicks Enter
+* 🍅bot messages the channel "Isaac will mockup the visual language studies. We are just waiting for someone to start the pom. If that's you, type "/start" to begin" 
 * Pam types "/iwill brainstorm the info architecture" and clicks Enter
+* 🍅bot messages the channel "Pam will brainstorm the info architecture. We are just waiting for someone to start the pom. If that's you, type "/start" to begin" 
 * Bmac does nothing (for this round... he just wants to hang in the channel)
 * Jess types "/start" 
 * 🍅bot messages the channel "Pom started! 🍅 You have 25 minutes, happy pomming!" 
@@ -21,13 +23,12 @@ Jess, Pam, Isaac and Bmac are working on a project together. They want to get de
 * At 25 minutes in 🍅bot messages @here on the channel "🍅⏳ Times up! The pom is over. Take a 5 minute break!⌚️"
 * After 5 minutes in 🍅bot messages @here on the channel "Ready for another pom? Type: "i'm ready" if you are pomming."
 * Bmac types "i'm ready" and 🍅bot responds to him only saying "So nice of you to join in. What will you be working on?Type '/iwill [and your goal]'" 
-* Bmac types "prototyping the home page" and clicks Enter. 🍅bot messages him "Your goal has been recorded. We are just waiting for someone to start the pom. We are just waiting for someone to start the pom. If that's you, type "/start" to begin" 
+* Bmac types "/i will prototype the home page" and clicks Enter. 🍅bot messages the channel "Bmac will prototype the homepage. We are just waiting for someone to start the pom. We are just waiting for someone to start the pom. If that's you, type "/start" to begin" 
 * Jess types "i'm ready" and 🍅bot responds to her only saying "will you continue to "wireframe the navigation flow?" Type "y" or "n"" 
 * If "y": 🍅bot responds to her only saying "Your goal has been recorded. We are just waiting for someone to start the pom. We are just waiting for someone to start the pom. If that's you, type "/start" to begin" 
 * If "n": 🍅bot responds to her only saying "Tell me, what's your goal for this pom? Type '/iwill [and your goal]'"
 * Bmac types "/start" ... and the flow begins again. 
  
-
 ## Commands
 
 ## Classes
