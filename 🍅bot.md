@@ -7,7 +7,7 @@
 ## Use Case
 Jess, Pam, Isaac and Bmac are working on a project together. They want to get design a handful of quick sketches and brainstorms independently and give each other feedback. This method helps them to work iteratively. 
 
-## User Flow
+## Typical User Flow
 * Jess, Pam, Isaac and Bmac join the #poms channel on Slack.
 * Jess types "/iwill wireframe the navigation flow" and clicks Enter
 * 🍅bot messages the channel "Jess will wireframe the navigation flow. We are just waiting for someone to start the pom. If that's you, type "/start" to begin" 
