@@ -25,7 +25,7 @@ Deploy `master` branch to the provisioned production server:
 
 ### Notes
 
-* You should be able to restart the bot service with the following command (you'll need to enter your sudo password), and all active integration bots should disconnect and reconnect:
+* You should be able to restart the bot service with the following command (you'll need to enter your sudo password), and all bots should disconnect and reconnect:
   * `ssh -t bots.bocoup.com sudo service bots restart`
 
 ## Vagrant
