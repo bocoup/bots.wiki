@@ -48,6 +48,8 @@ By default, production secrets are baked into the upstart script. This is great 
 
 Follow the [Local Development](https://github.com/bocoup/bots/wiki/Local-Development) instructions, adding slack bot tokens into your `.env` file for any/all bots you're currently testing.
 
+Just don't actually run the bot with `npm run start-dev`.
+
 ### Create the vagrant box
 
 1. Initialize and provision the vagrant vm
