@@ -46,7 +46,7 @@ In order to test deployment before actually deploying to production, follow thes
 
 By default, production secrets are baked into the upstart script. This is great for deploying bots to the production server, but isn't great for testing. _Testing MUST be done on a totally separate slack bot._
 
-_(reference dev instructions here, setting up `.env` file, etc)_
+Follow the [Local Development](https://github.com/bocoup/bots/wiki/Local-Development) instructions, adding slack bot tokens into your `.env` file for any/all bots you're currently testing.
 
 ### Create the vagrant box
 
